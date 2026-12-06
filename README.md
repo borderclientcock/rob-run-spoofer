@@ -21,6 +21,3 @@ The corresponding release documentation describes configuration options and avai
 
 Check the individual release documentation for supported environments. Review operating system, architecture, dependency and configuration requirements before use.
 
-## Package
-
-ROB RUN SPOOFER is distributed in a password-protected archive. Release information contains the corresponding documentation.
